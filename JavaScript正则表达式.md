@@ -89,7 +89,7 @@ input忽悠不介绍了
 
 ## 参考资料
 
-[JavaScript正则介绍](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_Expressions#special-negated-look-ahead)
-[Lookahead表达式](https://www.stefanjudis.com/today-i-learned/the-complicated-syntax-of-lookaheads-in-javascript-regular-expressions/)
-[exec函数介绍](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/RegExp/exec)
-[正则在线测试](https://regex101.com/?tdsourcetag=s_pcqq_aiomsg)
+- [JavaScript正则介绍](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_Expressions#special-negated-look-ahead)
+- [Lookahead表达式](https://www.stefanjudis.com/today-i-learned/the-complicated-syntax-of-lookaheads-in-javascript-regular-expressions/)
+- [exec函数介绍](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/RegExp/exec)
+- [正则在线测试](https://regex101.com/?tdsourcetag=s_pcqq_aiomsg)
